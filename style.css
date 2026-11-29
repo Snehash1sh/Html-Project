@@ -133,7 +133,7 @@ h1{
     margin-left: 40px;
     margin-right: 20px;
     margin-top: 30px;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
     border-radius: 2%;
 }
 .pfp{
@@ -471,28 +471,28 @@ h1{
 .menubar1{
 display: flex;
 flex-direction: column;
-gap: 50px;
+gap: 30px;
 margin-left: 40px;
 margin-right: 10px;
 height: 500px;
 padding-left: 15px;
 padding-top: 20px ;
 padding-bottom: 20px ;
-width: 430px;
+width: 435px;
 background-color: #fff;
 border-radius: 5% 5% 0 0;
 }
 .menubar2{
 display: flex;
 flex-direction: column;
-gap: 50px;
+gap: 30px;
 margin-left: 40px;
 margin-right: 10px;
 height: 100px;
 padding-left: 15px;
 padding-top: 20px ;
 padding-bottom: 20px ;
-width: 430px;
+width: 435px;
 background-color: #fff;
 border-radius: 0 0 9% 9%;
 }
@@ -503,4 +503,44 @@ border-radius: 0 0 9% 9%;
   white-space: nowrap;
   gap: 20px;
   background-color: #fff;
+
 }
+.menuitem :hover{
+  background-color:rgb(243, 164, 28);
+  transition: 0.5s ease;
+}
+#logout_txt:hover{
+  background-color: #f61111;
+  color: #fff;
+}
+.whole_left_side{
+  display: inline-block;
+}
+#whole_page{
+  display: flex;
+  
+}
+.whole_right_side{
+  display: inline-block;
+}
+h2{
+  font-size:50px;
+  padding-top: 15px;
+}
+.whole_right_page{
+  display: flex;
+  flex-direction: column;
+}
+.home_menu{
+  display: grid;
+  grid-template-columns:repeat(4,1fr)
+}
+.home_menu_item{
+  padding: 10px;
+  border: solid 2px black;
+  background-color:rgb(226, 114, 91);
+  margin: 10px;
+}
+.food_image{
+  height: 120px;
+  width: 200px;
