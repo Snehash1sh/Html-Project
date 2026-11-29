@@ -481,6 +481,7 @@ padding-bottom: 20px ;
 width: 435px;
 background-color: #fff;
 border-radius: 5% 5% 0 0;
+border: solid grey 2px;
 }
 .menubar2{
 display: flex;
@@ -488,13 +489,14 @@ flex-direction: column;
 gap: 30px;
 margin-left: 40px;
 margin-right: 10px;
-height: 100px;
+height: 110px;
 padding-left: 15px;
 padding-top: 20px ;
 padding-bottom: 20px ;
 width: 435px;
 background-color: #fff;
 border-radius: 0 0 9% 9%;
+border: solid grey 2px;
 }
 .menuitem{
   display: grid;
@@ -547,4 +549,43 @@ h2{
 }
 .food_image{
   height: 120px;
-  width: 200px;
+  width: 200px;}
+.price{
+  position: relative;
+  left: 10px;
+  background: none;
+}
+.cartpg{
+  background-color:yellow;
+  padding: 30px;
+  border-radius: 6%;
+  display: inline-block;
+  margin: 10px;
+}
+.carter{
+  background-color:yellow;
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  gap: 0px;
+  padding: 10px;
+  margin-left: 10px;
+  margin-right: 20px;
+  border: solid 2px black;
+}
+.topbarcart{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  left: 1050px;
+  padding: 20px;
+  margin: 20px;
+}
+.topbarcart:hover{
+
+  background-color: red;
+  width: fit-content;
+  transition: 0.45s ease-out;
+  scale: 120%;
+  border: solid 2px black;
+}
