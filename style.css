@@ -541,6 +541,10 @@ h2{
   background-color:rgb(226, 114, 91);
   margin: 10px;
 }
+.home_menu_item:hover{
+  scale: 120%;
+  transition: 0.45s;
+}
 .food_image{
   height: 120px;
   width: 200px;
