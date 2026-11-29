@@ -1,0 +1,101 @@
+.location-container {
+    margin: 40px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.location-container h1 {
+    color: orange;
+    font-size: 35px;
+}
+
+.location-card {
+    background: linear-gradient(
+        135deg,
+        rgb(4, 64, 30),
+        rgb(70, 110, 35)
+    );
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.location-card h2 {
+    color: orange;
+}
+
+.location-card p {
+    color: white;
+    font-size: 18px;
+    margin: 15px;
+}
+
+.location-card iframe {
+    border-radius: 10px;
+}
+
+.location-card .button {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.text_fancy{
+  font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+  background: none;
+}
+.text{
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  margin-bottom: 5px;
+  margin-top: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+  background: none;
+}
+.Bubble_button {
+  z-index: 1;
+  position: relative;
+  font-size: inherit;
+  font-family: inherit;
+  color: white;
+  padding: 0.5em 1em;
+  outline: none;
+  border: none;
+  background-color: hsl(236, 32%, 26%);
+  overflow: hidden;
+  transition: color 0.4s ease-in-out;
+}
+
+.Bubble_button::before {
+  content: '';
+  z-index: -1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  background-color:orange;
+  transform-origin: center;
+  transform: translate3d(-50%, -50%, 0) scale3d(0, 0, 0);
+  transition: transform 0.45s ease-in-out;
+}
+
+.Bubble_button:hover {
+  cursor: pointer;
+  color: #161616;
+}
+
+.Bubble_button:hover::before {
+  transform: translate3d(-50%, -50%, 0) scale3d(15, 15, 15);
+}
